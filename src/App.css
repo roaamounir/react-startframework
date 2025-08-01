@@ -1,0 +1,432 @@
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Logo styles and animation */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter:none !important;
+}
+.logo.react:hover {
+  filter: none !important;
+}
+a:hover {
+    color: white;
+}
+/* Keyframe animation for rotating logo */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply animation to second logo if no motion preference */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Card section padding */
+.card {
+  padding: 2em;
+}
+
+/* Docs link style */
+.read-the-docs {
+  color: #888;
+}
+
+/* Body background and font settings */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1abc9c;
+}
+
+/* Navbar styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2c3e50;
+  color: white;
+  padding: 30px 40px; 
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: padding 0.3s ease, background-color 0.3s ease;
+}
+.navbar-shrink {
+  padding: 10px 40px; 
+}
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.nav-links li .active-link {
+  background-color: #1abc9c;
+  color: white;
+}
+
+/* Hover effect */
+.nav-links li a:hover {
+  background-color: #1abc9c;
+  color: white;
+}
+
+/* Hamburger menu */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+}
+
+/* Responsive for small screens */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: #2c3e50;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 200px;
+    display: none;
+    padding: 1rem;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+
+  .nav-links li a {
+    width: 100%;
+    display: block;
+  }
+}
+
+/* Decorative line under headings */
+.line {
+  width: 100px;
+  height: 5px;
+  background-color: white;
+}
+
+/* Star icon styles */
+.fa-star {
+  color: white;
+  font-size: 24px;
+}
+
+/* Hero section styling */
+.hero-section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  margin-top: 80px;
+}
+
+/* Hero image */
+.hero-img {
+  width: 150px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* Footer main container */
+.footer {
+  background-color: #2c3e50;
+  color: white;
+  padding-top: 40px;
+  text-align: center;
+}
+
+/* Footer inner container */
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Footer sections layout */
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Footer column section */
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+}
+
+/* Footer headings */
+.footer-column h3 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+/* Footer paragraphs */
+.footer-column p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* Social media icon container */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* Social icon styles */
+.social-icons a {
+  color: white;
+  font-size: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid white;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect on icons */
+.social-icons a:hover {
+  background-color: #18bc9c;
+  color: white;
+  border-color: #18bc9c;
+}
+
+/* Bottom section of the footer */
+.footer-bottom {
+  background-color: #1a252f;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* About section main container */
+.about-main {
+  text-align: center;
+  padding: 100px 20px;
+  margin-top: 100px;
+}
+
+/* Page layout wrapper */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Page content wrapper */
+.content {
+  flex: 1;
+}
+
+/* About section headings */
+.about-main h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* About section paragraphs */
+.about-main p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Profile page section */
+.profile-page {
+  background-color: white;
+  padding-top: 35%;
+  padding-bottom: 50px;
+}
+
+/* Portfolio item box */
+.portfolio-item {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+/* Portfolio hover overlay */
+.portfolio-item .overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(26, 188, 156, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* Show overlay on hover */
+.portfolio-item:hover .overlay {
+  opacity: 1;
+}
+
+/* Fullscreen layer modal */
+.layer {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Modal image styles */
+.modal-img {
+  max-width: 50%;
+  max-height: 50%;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #000;
+}
+
+/* Profile page heading */
+.profile-page h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: rgb(44, 62, 80);
+}
+
+/* Decorative line in profile section */
+.profileStar .line {
+  width: 80px;
+  height: 4px;
+  background-color: rgb(44, 62, 80);
+  border-radius: 2px;
+}
+
+/* Star icon color for profile section */
+.profileStar .fa-star {
+  color: rgb(44, 62, 80);
+}
+
+/* Contact section styles */
+.contact-section {
+  background-color: white;
+  padding-top: 20%;
+  padding-bottom: 50px;
+}
+
+/* Section title */
+.section-title {
+  font-size: 40px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Decorative underline for titles */
+.section-underline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.section-underline span {
+  width: 60px;
+  height: 3px;
+  background-color: #2c3e50;
+}
+
+.section-underline i {
+  color: #2c3e50;
+}
+
+/* Contact form wrapper */
+.contact-form {
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Form input styles */
+.contact-form .form-control {
+  padding: 10px 15px;
+  font-size: 16px;
+}
+
+.form-control {
+  border-bottom: solid 1px rgb(61, 58, 58) !important;
+  border: none;
+  box-shadow: none !important;
+}
+
+/* Submit button styles */
+.btn-success {
+  background-color: #1abc9c;
+  border: none;
+}
+
+/* Submit button hover */
+.btn-success:hover {
+  background-color: #1abc9c;
+}
+
+
